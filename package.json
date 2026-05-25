@@ -1,8 +1,35 @@
 {
-  "name": "swayloop-app",
-  "version": "1.0.0",
-  "description": "TODO: 한 줄 설명",
-  "private": true,
+  "name": "@swayloop/eslint-config",
+  "version": "0.0.0",
+  "description": "Shared ESLint flat config for swayloop org projects (Node + TypeScript)",
+  "type": "module",
+  "main": "index.js",
+  "exports": {
+    ".": "./index.js"
+  },
+  "files": [
+    "index.js"
+  ],
+  "keywords": [
+    "eslint",
+    "eslint-config",
+    "flat-config",
+    "typescript",
+    "swayloop"
+  ],
+  "author": "swayloop",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/swayloop/eslint-config.git"
+  },
+  "bugs": {
+    "url": "https://github.com/swayloop/eslint-config/issues"
+  },
+  "homepage": "https://github.com/swayloop/eslint-config#readme",
+  "publishConfig": {
+    "access": "public"
+  },
   "scripts": {
     "prepare": "husky",
     "preinstall": "npx only-allow pnpm"
@@ -11,10 +38,21 @@
   "engines": {
     "node": ">=20"
   },
+  "peerDependencies": {
+    "eslint": ">=9",
+    "typescript": ">=5"
+  },
+  "dependencies": {
+    "@eslint/js": "^9.18.0",
+    "eslint-config-prettier": "^9.1.0",
+    "typescript-eslint": "^8.20.0"
+  },
   "devDependencies": {
     "@commitlint/cli": "^20.4.3",
     "@commitlint/config-conventional": "^20.4.3",
     "@swayloop/commitlint-config": "^0.2.0",
-    "husky": "^9.1.7"
+    "eslint": "^9.18.0",
+    "husky": "^9.1.7",
+    "typescript": "^5.7.0"
   }
 }
