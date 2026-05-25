@@ -1,6 +1,6 @@
 {
   "name": "@swayloop/eslint-config",
-  "version": "0.0.0",
+  "version": "1.0.0",
   "description": "Shared ESLint flat config for swayloop org projects (Node + TypeScript)",
   "type": "module",
   "main": "index.js",
